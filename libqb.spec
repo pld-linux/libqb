@@ -7,13 +7,13 @@
 Summary:	libqb - high performance client server reusable features
 Summary(pl.UTF-8):	libqb - wysoko wydajne funkcje architektury klient-serwer
 Name:		libqb
-Version:	2.0.9
+Version:	2.0.10
 Release:	1
 License:	LGPL v2.1+
 Group:		Libraries
 #Source0Download: https://github.com/ClusterLabs/libqb/releases
 Source0:	https://github.com/ClusterLabs/libqb/releases/download/v%{version}/%{name}-%{version}.tar.xz
-# Source0-md5:	cbf1fba20e9282b570b953b8ce7e75d8
+# Source0-md5:	b85473ef9bfa56c955c45c0b26685ac8
 URL:		https://github.com/ClusterLabs/libqb
 %{?with_tests:BuildRequires:	check-devel >= 0.9.4}
 BuildRequires:	doxygen
